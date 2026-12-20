@@ -1,0 +1,6 @@
+jupyterlab
+numpy
+pillow
+imageio
+imageio-ffmpeg
+matplotlib
